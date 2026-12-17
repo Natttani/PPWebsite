@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /kindergarten.db
+Disallow: /*.db$
+Disallow: /private/
+Disallow: /admin/
+Crawl-delay: 2
+
+Sitemap: http:/f1350300.xsph.ru/sitemap.xml
